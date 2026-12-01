@@ -275,7 +275,7 @@ const cupHistory = [
   { date: "2026-11-25", holder: "chicago", challenger: "seattle", winner: "chicago" },
   { date: "2026-11-27", holder: "chicago", challenger: "ny-rangers", winner: "chicago" },
   { date: "2026-11-29", holder: "chicago", challenger: "minnesota", winner: "chicago" },
-  { date: "2026-11-29", holder: "chicago", challenger: "winnipeg", winner: "chicago" },
+  { date: "2026-11-30", holder: "chicago", challenger: "winnipeg", winner: "chicago" },
 ];
 
 // 1. Automatically map every NHL team to its owner from index.html
