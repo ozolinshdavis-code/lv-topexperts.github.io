@@ -1,4 +1,4 @@
-const currentChamp = "chicago";
+const currentChamp = "nashville";
 
 let currentChallenger = "";
 let nextHome = "";
@@ -169,7 +169,7 @@ const teamPoints = [
   { "los-angeles": "0" },
   { minnesota: "1" },
   { montreal: "0" },
-  { nashville: "1" },
+  { nashville: "2" },
   { "new-jersey": "1" },
   { "ny-islanders": "0" },
   { "ny-rangers": "0" },
@@ -276,6 +276,7 @@ const cupHistory = [
   { date: "2026-11-27", holder: "chicago", challenger: "ny-rangers", winner: "chicago" },
   { date: "2026-11-29", holder: "chicago", challenger: "minnesota", winner: "chicago" },
   { date: "2026-11-30", holder: "chicago", challenger: "winnipeg", winner: "chicago" },
+  { date: "2026-12-03", holder: "chicago", challenger: "nashville", winner: "nashville" },
 ];
 
 // 1. Automatically map every NHL team to its owner from index.html
