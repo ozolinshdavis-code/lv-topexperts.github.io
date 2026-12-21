@@ -281,7 +281,7 @@ const cupHistory = [
   { date: "2026-12-07", holder: "columbus", challenger: "tampa", winner: "columbus" },
   { date: "2026-12-10", holder: "columbus", challenger: "minnesota", winner: "columbus" },
   { date: "2026-12-12", holder: "columbus", challenger: "montreal", winner: "montreal" },
-  { date: "2026-12-14", holder: "montreal", challenger: "montreal", winner: "edmonton" },
+  { date: "2026-12-14", holder: "montreal", challenger: "edmonton", winner: "montreal" },
   { date: "2026-12-18", holder: "montreal", challenger: "buffalo", winner: "buffalo" },
   { date: "2026-12-20", holder: "buffalo", challenger: "los-angeles", winner: "buffalo" },
 ];
